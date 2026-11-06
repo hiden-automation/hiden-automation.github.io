@@ -1,0 +1,34 @@
+# Hiden
+
+> A Hiden desenvolve automações inteligentes e sob medida que eliminam tarefas repetitivas em empresas e profissionais liberais no Brasil.
+
+## Serviços
+
+- Automação de WhatsApp: respostas automáticas, qualificação de leads, integração com CRM, relatórios e métricas.
+- Automação de agenda: agendamento inteligente, lembretes automáticos, confirmação via WhatsApp, redução de faltas.
+- Automação de orçamentos: geração, envio automático, acompanhamento de status, conversão em vendas.
+- Automação de redes sociais: postagens programadas, interação automática, relatórios de desempenho.
+- Automação de documentos: contratos e propostas, preenchimento em lote, exportação em PDF/DOCX, coleta de assinaturas.
+- Integração de sistemas: Google Planilhas, API e webhooks, atualização em tempo real.
+
+## Para quem
+
+Profissionais liberais, clínicas, e-commerces, agências e empresas de médio e grande porte com processos repetitivos.
+
+## Como funciona
+
+1. Entendemos o negócio e identificamos oportunidades de automação.
+2. Planejamos uma automação personalizada.
+3. Desenvolvemos, testamos e otimizamos.
+4. Entregamos e acompanhamos os resultados.
+
+A implementação leva em média de 3 a 15 dias úteis. O cliente não precisa de conhecimentos técnicos. O investimento é proporcional ao escopo, com proposta após a reunião inicial.
+
+## Contato
+
+- WhatsApp: [+55 11 99361-8670](https://wa.me/5511993618670)
+
+## Páginas
+
+- [Página inicial](https://hiden-automation.github.io/)
+- [Termos de Uso e Política de Privacidade](https://hiden-automation.github.io/termos-e-privacidade.html)

@@ -385,7 +385,7 @@ ul {
 .benefit-icon.blue-dark { background: #dbeafe; color: #1d4ed8; }
 .benefit-icon.blue-light { background: #e0f2fe; color: #0284c7; }
 
-.benefit-item h4 {
+.benefit-item h2 {
   font-size: 0.95rem;
   font-weight: 700;
   margin-bottom: 2px;
@@ -591,7 +591,7 @@ ul {
   border: 2px solid var(--white);
 }
 
-.step-card h4 {
+.step-card h3 {
   font-size: 1rem;
   font-weight: 700;
   margin-bottom: 6px;
@@ -826,6 +826,11 @@ ul {
   color: var(--text-secondary);
 }
 
+.footer-about {
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
 .site-footer-content {
   display: flex;
   align-items: center;
@@ -1014,7 +1019,7 @@ ul {
     width: 22px;
     height: 22px;
   }
-  .step-card h4 {
+  .step-card h3 {
     margin-top: 2px;
   }
   .step-card p {
@@ -1156,7 +1161,7 @@ ul {
   border: 2px solid var(--white);
 }
 
-.step-card h4 {
+.step-card h3 {
   font-size: 1.05rem;
   font-weight: 700;
   margin-bottom: 8px;
@@ -1314,7 +1319,7 @@ ul {
     text-align: left;
   }
 
-  .step-card h4 {
+  .step-card h3 {
     font-size: 1rem;
     margin-bottom: 4px;
   }

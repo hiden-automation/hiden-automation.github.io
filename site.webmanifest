@@ -1,0 +1,12 @@
+{
+  "name": "Hiden - Automação Sob Medida",
+  "short_name": "Hiden",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070919",
+  "theme_color": "#070919",
+  "icons": [
+    { "src": "/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
