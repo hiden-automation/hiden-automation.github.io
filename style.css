@@ -831,6 +831,21 @@ ul {
   line-height: 1.6;
 }
 
+.footer-company {
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.footer-company a {
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.footer-company a:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
 .site-footer-content {
   display: flex;
   align-items: center;
